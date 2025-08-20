@@ -1,0 +1,97 @@
+body{
+  margin:0 ;
+  padding: 0;
+  background-color: aqua;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container{
+  width: 400px;
+  padding:20px;
+  background-color: white;
+  box-shadow: 0 4px 8px black;
+  border-radius: 8px;
+}
+.input-container{
+  width: 100%;
+  display: flex;
+  border: 1px solid beige;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.cityinput{
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 10px;
+  font-size: 15px;
+}
+.searchicon{
+ padding: 10px;
+ cursor: pointer;
+}
+.image{
+  text-align: center;
+}
+.temp,.location,.country{
+  margin-top: 10px;
+  font-size: 20px;
+  text-align: center;
+  text-transform: uppercase;
+
+}
+.temp{
+  font-weight:400 ;
+}
+.location{
+  color: orange;
+}
+.country{
+  font-size: 10px;
+}
+.cond{
+  display:flex;
+  justify-content: center;
+  gap: 50px;
+  text-align: center;
+  margin-top: 10px;
+  align-items: center;
+}
+.cond div{
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+}
+.cond div span{
+  font-size: 20px;
+}
+.cond div span:nth-child(2){
+  font-size: 15px;
+}
+.data-container{
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+.humidity{
+  margin-left: 50px;
+}
+.wind{
+  margin-right: 50px;
+}
+.data{
+  text-align: center;
+}
+.copyright{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top:20px
+}
+.w{
+  width: 64px;
+  height: 64px;
+}
